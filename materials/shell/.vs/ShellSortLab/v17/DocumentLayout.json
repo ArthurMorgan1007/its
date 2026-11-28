@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\introduction_to_speciality_ssau_ist\\materials\\shell\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B2B0DD9-3B24-4BFE-90F7-EA3B7E847C75}|src\\ShellSortLab\\ShellSortLab.csproj|c:\\users\\admin\\downloads\\introduction_to_speciality_ssau_ist\\materials\\shell\\src\\shellsortlab\\experiments\\countexperiment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B2B0DD9-3B24-4BFE-90F7-EA3B7E847C75}|src\\ShellSortLab\\ShellSortLab.csproj|solutionrelative:src\\shellsortlab\\experiments\\countexperiment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CountExperiment.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\introduction_to_speciality_ssau_ist\\materials\\shell\\src\\ShellSortLab\\Experiments\\CountExperiment.cs",
+              "RelativeDocumentMoniker": "src\\ShellSortLab\\Experiments\\CountExperiment.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\introduction_to_speciality_ssau_ist\\materials\\shell\\src\\ShellSortLab\\Experiments\\CountExperiment.cs",
+              "RelativeToolTip": "src\\ShellSortLab\\Experiments\\CountExperiment.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T05:24:56.309Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
